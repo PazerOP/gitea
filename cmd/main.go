@@ -119,6 +119,7 @@ func NewMainApp(appVer AppVersion) *cli.Command {
 		CmdHook,
 		CmdKeys,
 		CmdDump,
+		CmdRestore,
 		CmdAdmin,
 		CmdMigrate,
 		CmdDoctor,
